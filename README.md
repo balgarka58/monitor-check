@@ -1,6 +1,6 @@
 # Monitor Check
 
-Лёгкая полноэкранная офлайн-утилита на Python (`Tkinter`) для проверки монитора перед покупкой или продажей. Работает на **Linux**, **Windows** и **macOS** в один файл без сторонних библиотек.
+Лёгкая полноэкранная офлайн-утилита на Python (`Tkinter`) для проверки монитора. Работает на **Linux**, **Windows** и **macOS** в один файл без сторонних библиотек.
 
 ## Запуск
 
@@ -32,8 +32,6 @@ cd "$HOME\Downloads"; Expand-Archive -Path "monitor-check-main.zip" -Destination
 ```bash
 brew install python-tk && cd ~/Downloads && unzip -o monitor-check-main.zip && python3 monitor-check-main/monitor_check.py
 ```
-
-*(Если ваш репозиторий называется иначе, замените `monitor-check-main` в команде на имя скачанного архива).*
 
 ## Управление
 - `1`–`4` или **Клик** — выбор матрицы (`IPS`, `VA`, `TN`, `OLED`)
